@@ -31,6 +31,6 @@ releases whose signature matches the project's release key.
 
 ## Problems
 
-Open an issue with the launcher's problem report (it removes names and paths).
+Open an issue and attach the logs the launcher collects for you.
 
 Tekken is a trademark of Bandai Namco Entertainment. This is a fan project; you need your own copy of the game.
