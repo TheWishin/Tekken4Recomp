@@ -21,14 +21,15 @@ More limits: [known issues](https://github.com/PS2recomp-swiss-team/tekken4-reco
 
 ## How to play
 
-1. Download `Tekken4-Online-v0.1.7-Windows-x64.zip` from the
+1. Download `Tekken4-Online-v0.1.8-Windows-x64.zip` from the
    [latest release](https://github.com/TheWishin/Tekken4Recomp/releases/latest)
    and extract the whole zip into a new, empty folder.
-2. Open **Tekken 4 Online.exe**. Windows may warn you because the program is not signed.
+2. Open **Tekken 4 Online.exe**. This file is Python's own signed program (so it has Python's icon) and only opens the
+   launcher.
 3. On **Build**, choose **your own** Tekken 4 USA disc image (ISO) and press **BUILD GAME**. It takes a few minutes.
    Keep the ISO where it is: the game reads it while you play.
-4. Play offline, or open **Play online**. For online play both players need the same version.
-   After an update, build the game again.
+4. Play offline, or open **Play online**. 0.1.7 and 0.1.8 play together; with any other version both players need the
+   same one. If an update changes the game, the launcher asks you to build it once more.
 
 Everything the build needs is in the zip. No BIOS or game files are included or downloaded.
 
@@ -36,9 +37,13 @@ You need Windows 10 or 11 (64-bit), 4 GB RAM, about 4 GB of free space besides y
 OpenGL 4.3. OpenGL 3.3 cards can try it, but we have not tested a real old card yet.
 Older 4-core processors (about 2012-2014) can drop below 60 fps on heavy stages.
 
+**Updating from 0.1.7:** press **Check for updates** in the launcher. The game did not change, so you can play at once;
+only OpenRecomp-FGC asks for one more build. If Windows already removed your old start file, open **Tekken4.cmd** and
+update from there.
+
 **Updating from 0.1.6:** update [OpenRecomp-FGC](https://github.com/TheWishin/OpenRecomp-FGC/releases) to 0.1.10 first,
 then update Tekken 4 in it and build the game once more. Your settings and saves stay.
-0.1.6 and 0.1.7 cannot play each other online.
+0.1.6 cannot play online with newer versions.
 
 **Other launchers:** [OpenRecomp-FGC](https://github.com/TheWishin/OpenRecomp-FGC/releases) can install, build and update
 Tekken 4 for you. RecompLauncher, a separate program by another team, can use the Windows x64 zip.
@@ -47,8 +52,8 @@ Tekken 4 for you. RecompLauncher, a separate program by another team, can use th
 
 From 0.1.7 on, each release has two zips:
 
-- `Tekken4-Online-v0.1.7-Windows-x64.zip`: Tekken 4 with its own launcher. Take this one if you are new.
-- `OpenRecomp-Tekken4-v0.1.7.zip`: the same game together with OpenRecomp-FGC.
+- `Tekken4-Online-v0.1.8-Windows-x64.zip`: Tekken 4 with its own launcher. Take this one if you are new.
+- `OpenRecomp-Tekken4-v0.1.8.zip`: the same game together with OpenRecomp-FGC.
 
 `SHA256SUMS` and `SHA256SUMS.sig` are for checking the download. You do not need them to play.
 Tekken 4 Online and OpenRecomp-FGC only install updates signed with the project's release key.
